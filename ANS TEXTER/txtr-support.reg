@@ -1,0 +1,46 @@
+Windows Registry Editor Version 5.00
+
+; =========================================================
+;  CURSOR'S ANS TEXTER XP ASSOCIATION FILE
+;  Makes .txtr files open with ANS Texter XP
+; =========================================================
+
+; --- Associate .txtr with ANSTXTRFile type ---
+[HKEY_CLASSES_ROOT\.txtr]
+@="ANSTXTRFile"
+
+; --- Define what ANSTXTRFile actually is ---
+[HKEY_CLASSES_ROOT\ANSTXTRFile]
+@="ANS Texter Document"
+
+; --- Set the icon to ANSTXTR.EXE (index 0) ---
+[HKEY_CLASSES_ROOT\ANSTXTRFile\DefaultIcon]
+@="C:\\Program Files\\ANS\\ANS TEXTER\\ANSTXTR.EXE,0"
+
+; --- Command to open .txtr files ---
+[HKEY_CLASSES_ROOT\ANSTXTRFile\shell\open\command]
+@="\"C:\\Program Files\\ANS\\ANS TEXTER\\ANSTXTR.EXE\" \"%1\""
+
+; --- Add New ? ANS Texter Document option ---
+[HKEY_CLASSES_ROOT\.txtr\ShellNew]
+"NullFile"=""
+
+; =========================================================
+; Force "Open With ANS Texter" to appear at the top in Windows 11
+; =========================================================
+
+; =========================================================
+; Open With ANS Texter — main right-click menu in Windows 11
+; =========================================================
+
+[HKEY_CLASSES_ROOT\*\shell\OpenWithANS]
+@="Open With ANS Texter"
+"Icon"="C:\\Program Files\\ANS\\ANS TEXTER\\ANSTXTR.EXE"
+
+[HKEY_CLASSES_ROOT\*\shell\OpenWithANS\command]
+@="\"C:\\Program Files\\ANS\\ANS TEXTER\\ANSTXTR.EXE\" \"%1\""
+
+
+; =========================================================
+;  End of file — Cursor 2025
+; =========================================================
